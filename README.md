@@ -21,8 +21,6 @@
 This repository provides an author-maintained public reimplementation of the ECCV 2026 paper
 <br>[Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs](https://arxiv.org/pdf/2606.26387).
 
-This public version uses Hugging Face Trainer with eager/SDPA attention and does not include the full internal experimental codebase. The original training setup described in the paper used OpenRLHF and FlashAttention-2.
-
 **You are encouraged to read the illustrated walkthrough of the paper on the [project website](https://xixiaouab.github.io/VIGIL/).**
 
 <p align="center">
